@@ -1,0 +1,4 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:#fafafa;color:#111}
+*{box-sizing:border-box}
+input,textarea,button{font:inherit}
+pre{background:#fff;border:1px solid #eee;padding:1rem;border-radius:.5rem}

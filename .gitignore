@@ -1,0 +1,14 @@
+# Node
+node_modules
+npm-debug.log*
+dist
+.DS_Store
+
+# Env
+.env
+.env.*
+server/.env
+web/.env
+
+# Misc
+static/qrcodes
